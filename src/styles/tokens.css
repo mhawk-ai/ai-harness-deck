@@ -1,0 +1,63 @@
+/* ===================================================================
+   THEME TOKENS — edit ONLY this :root block to re-theme the whole deck.
+   The SAME token vocabulary as the `slides` (Slidev) and `webdeck` skills,
+   so a brand looks identical across all of them. The values below are a
+   "dark product" default — REPLACE them to match the brief or the brand.
+   =================================================================== */
+:root {
+  /* Surfaces — MH-Services dark-first (BG #0a0e1a, surface #111827) */
+  --bg: #0a0e1a;
+  --bg-grad-1: rgba(6, 182, 212, 0.14);
+  --bg-grad-2: rgba(30, 58, 138, 0.12);
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.065);
+
+  /* Ink — MH text #e2e8f0 / muted #94a3b8 / dim #64748b */
+  --fg: #e2e8f0;
+  --fg-muted: #94a3b8;
+  --fg-faint: #64748b;
+
+  /* Hairlines — MH border rgba(148,163,184,.15) */
+  --hair: rgba(148, 163, 184, 0.15);
+  --hair-2: rgba(148, 163, 184, 0.08);
+
+  /* Accent — ONE accent. Cyan → deep navy (MH signature, within hue band). */
+  --primary: #06b6d4;
+  --accent: linear-gradient(
+    115deg,
+    #67e8f9 0%,
+    #22d3ee 38%,
+    #06b6d4 70%,
+    #1e3a8a 100%
+  );
+  --accent-ink: #04121a;
+
+  /* Radius — MH card 12px / button 8px */
+  --radius: 14px;
+  --radius-sm: 9px;
+  --radius-lg: 18px;
+
+  /* Depth — MH uses cyan glows, not black shadows */
+  --shadow: 0 40px 110px -50px rgba(0, 0, 0, 0.9);
+  --glow: 0 0 60px -10px rgba(6, 182, 212, 0.45);
+
+  /* Type */
+  --font-head: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text',
+    sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Motion */
+  --dur: 0.4s;
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Atmosphere */
+  --grain: 0.03;
+  --vignette: rgba(0, 0, 0, 0.28);
+
+  /* Responsive gutter — fluid side / vertical padding */
+  --gutter: clamp(28px, 6vw, 120px);
+  --gutter-y: clamp(40px, 8vh, 96px);
+}
